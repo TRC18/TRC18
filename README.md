@@ -1,16 +1,13 @@
-## Hi there 👋
+Hi, I'm TRC18
 
-<!--
-**TRC18/TRC18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m building a data science and machine learning portfolio with Python.
 
-Here are some ideas to get you started:
+## Focus areas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Data analysis and exploratory visualization
+- Regression and machine learning workflows
+- Reproducible preprocessing and model evaluation
+
+## Featured project
+
+- [Credit-card consumption prediction](https://github.com/TRC18/credit-card-consumption) — a Python regression workflow for customer consumption estimation.
