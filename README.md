@@ -20,6 +20,16 @@ A Python regression workflow that joins customer behavior and demographic data, 
 
 [Explore the project and setup guide](https://github.com/TRC18/credit-card-consumption#readme)
 
+### [E-commerce marketing insights](https://github.com/TRC18/ecommerce-marketing-insights)
+
+A reproducible marketing analytics capstone covering invoice calculations, customer segmentation, basket analysis, cohort retention and purchase prediction.
+
+- **Analysis** — Distinct-order KPIs, RFM profiles and K-Means clustering.
+- **Evaluation** — Time-separated features and labels with baseline comparisons.
+- **Learning** — A fictional demo, tests and interview study guide.
+
+[Explore the project](https://github.com/TRC18/ecommerce-marketing-insights#readme)
+
 ## Tools
 
 Python · pandas · NumPy · scikit-learn · Jupyter · pytest
